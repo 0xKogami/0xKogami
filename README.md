@@ -1,7 +1,10 @@
 <div align="center">
 
-# 0xKogami
-**System Developer · Bot Developer · Full-Stack Web & Automation**
+<img src="./assets/banner.jpg" alt="Wahdiat Resna / 0xKogami Banner" width="100%" />
+
+# Wahdiat Resna
+**System Developer · Bot Developer · Full-Stack Web & Automation**  
+*GitHub: @0xKogami*
 
 > Membangun aplikasi web operasional, perancangan database, bot komunitas & otomasi alur kerja.
 
@@ -21,7 +24,7 @@
 
 ### 👨‍💻 Tentang Saya
 
-Saya adalah seorang **System Developer & Bot Creator** yang berfokus pada perancangan basis data, pengembangan aplikasi web operasional, serta pengembangan bot interaktif dan otomasi alur kerja (*automation workflows*).
+Halo, saya **Wahdiat Resna** (dikenal di GitHub sebagai **0xKogami**). Saya adalah seorang **System Developer & Bot Creator** yang berfokus pada perancangan basis data, pengembangan aplikasi web operasional, serta pengembangan bot interaktif dan otomasi alur kerja (*automation workflows*).
 
 - 🤖 **Spesialisasi Bot:** Pengembangan bot komunitas dan otomasi (Discord & Telegram), integrasi API pihak ketiga, *webhook handler*, *background workers*, serta *scripting* otomasi berbasis Node.js dan Python.
 - 🔭 **Fokus Sistem:** Perancangan sistem informasi berbasis web (*Laravel Ecosystem*), manajemen basis data relasional, otentikasi berbasis peran (*RBAC*), serta optimasi alur kerja sistem.
@@ -42,6 +45,7 @@ Saya adalah seorang **System Developer & Bot Creator** yang berfokus pada peranc
         <li>Integrasi API eksternal & notifikasi realtime</li>
       </ul>
       <p><code>Node.js</code> <code>discord.js</code> <code>Telegraf API</code> <code>Express</code></p>
+      <p><em>Preview dan tautan repositori tidak disediakan.</em></p>
     </td>
     <td width="50%" valign="top">
       <h4>⚙️ Workflow & API Automation Bots</h4>
@@ -52,6 +56,7 @@ Saya adalah seorang **System Developer & Bot Creator** yang berfokus pada peranc
         <li>Notifikasi otomatis ke chat group / monitoring system</li>
       </ul>
       <p><code>Python</code> <code>Node.js</code> <code>Puppeteer</code> <code>Redis</code> <code>Cron</code></p>
+      <p><em>Preview dan tautan repositori tidak disediakan.</em></p>
     </td>
   </tr>
 </table>
@@ -71,6 +76,7 @@ Saya adalah seorang **System Developer & Bot Creator** yang berfokus pada peranc
         <li><i>Role-Based Access Control</i> & ekspor laporan</li>
       </ul>
       <p><code>Laravel</code> <code>PHP</code> <code>Bootstrap</code> <code>SQL Server</code></p>
+      <p><em>Preview dan tautan repositori tidak disediakan.</em></p>
     </td>
     <td width="50%" valign="top">
       <h4>🏢 HRIS Web Application (<code>hris-app</code>)</h4>
@@ -81,14 +87,26 @@ Saya adalah seorang **System Developer & Bot Creator** yang berfokus pada peranc
         <li>Desain antarmuka responsif dan ramah pengguna</li>
       </ul>
       <p><code>Laravel</code> <code>Blade</code> <code>Custom CSS</code> <code>MySQL</code></p>
+      <p><em>Preview dan tautan repositori tidak disediakan.</em></p>
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
+      <h4>📦 CEISA 4.0 H2H (Host-to-Host)</h4>
+      <p>Sistem integrasi dokumen ekspor dan impor untuk memfasilitasi pertukaran data kepabeanan secara konsisten dan terpantau.</p>
+      <ul>
+        <li>Integrasi REST API Bea Cukai</li>
+        <li>Pertukaran data dokumen ekspor & impor</li>
+        <li>Pemantauan status & konsistensi data</li>
+      </ul>
+      <p><code>Laravel</code> <code>PHP</code> <code>REST API</code> <code>MySQL</code></p>
+      <p><em>Preview dan tautan repositori tidak disediakan.</em></p>
+    </td>
+    <td width="50%" valign="top">
       <h4>🏭 Computerized Maintenance Management System (CMMS)</h4>
       <p>Sistem manajemen pemeliharaan mesin manufaktur untuk pemantauan <i>machine downtime</i>, penanganan kendala produksi (*andon*), stok <i>sparepart</i>, dan jadwal pemeliharaan rutin (*preventive maintenance*).</p>
       <p><code>PHP</code> <code>Laravel</code> <code>Database Architecture</code> <code>SQL Server</code></p>
-      <p><em>Catatan: Preview dan tautan repositori tidak tersedia karena terikat kerahasiaan proyek.</em></p>
+      <p><em>Preview dan tautan repositori tidak tersedia karena terikat kerahasiaan proyek.</em></p>
     </td>
   </tr>
 </table>
