@@ -1,6 +1,6 @@
 <div align="center">
 
-# 0xKogami a.k.a Wahdiat Resna
+# 0xKogami
 **System Developer · Bot Developer · Full-Stack Web & Automation**
 
 > Membangun aplikasi web operasional, perancangan database, bot komunitas & otomasi alur kerja.
@@ -88,6 +88,7 @@ Saya adalah seorang **System Developer & Bot Creator** yang berfokus pada peranc
       <h4>🏭 Computerized Maintenance Management System (CMMS)</h4>
       <p>Sistem manajemen pemeliharaan mesin manufaktur untuk pemantauan <i>machine downtime</i>, penanganan kendala produksi (*andon*), stok <i>sparepart</i>, dan jadwal pemeliharaan rutin (*preventive maintenance*).</p>
       <p><code>PHP</code> <code>Laravel</code> <code>Database Architecture</code> <code>SQL Server</code></p>
+      <p><em>Catatan: Preview dan tautan repositori tidak tersedia karena terikat kerahasiaan proyek.</em></p>
     </td>
   </tr>
 </table>
