@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.jpg" alt="Wahdiat Resna / 0xKogami Banner" width="100%" />
+<img src="./assets/banner.jpeg" alt="Wahdiat Resna / 0xKogami Banner" width="100%" />
 
 # Wahdiat Resna
 **System Developer · Bot Developer · Full-Stack Web & Automation**  
