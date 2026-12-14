@@ -45,7 +45,6 @@ Halo, saya **Wahdiat Resna** (dikenal di GitHub sebagai **0xKogami**). Saya adal
         <li>Integrasi API eksternal & notifikasi realtime</li>
       </ul>
       <p><code>Node.js</code> <code>discord.js</code> <code>Telegraf API</code> <code>Express</code></p>
-      <p><em>Preview dan tautan repositori tidak disediakan.</em></p>
     </td>
     <td width="50%" valign="top">
       <h4>⚙️ Workflow & API Automation Bots</h4>
@@ -56,7 +55,6 @@ Halo, saya **Wahdiat Resna** (dikenal di GitHub sebagai **0xKogami**). Saya adal
         <li>Notifikasi otomatis ke chat group / monitoring system</li>
       </ul>
       <p><code>Python</code> <code>Node.js</code> <code>Puppeteer</code> <code>Redis</code> <code>Cron</code></p>
-      <p><em>Preview dan tautan repositori tidak disediakan.</em></p>
     </td>
   </tr>
 </table>
@@ -76,7 +74,6 @@ Halo, saya **Wahdiat Resna** (dikenal di GitHub sebagai **0xKogami**). Saya adal
         <li><i>Role-Based Access Control</i> & ekspor laporan</li>
       </ul>
       <p><code>Laravel</code> <code>PHP</code> <code>Bootstrap</code> <code>SQL Server</code></p>
-      <p><em>Preview dan tautan repositori tidak disediakan.</em></p>
     </td>
     <td width="50%" valign="top">
       <h4>🏢 HRIS Web Application (<code>hris-app</code>)</h4>
@@ -87,7 +84,6 @@ Halo, saya **Wahdiat Resna** (dikenal di GitHub sebagai **0xKogami**). Saya adal
         <li>Desain antarmuka responsif dan ramah pengguna</li>
       </ul>
       <p><code>Laravel</code> <code>Blade</code> <code>Custom CSS</code> <code>MySQL</code></p>
-      <p><em>Preview dan tautan repositori tidak disediakan.</em></p>
     </td>
   </tr>
   <tr>
@@ -100,13 +96,11 @@ Halo, saya **Wahdiat Resna** (dikenal di GitHub sebagai **0xKogami**). Saya adal
         <li>Pemantauan status & konsistensi data</li>
       </ul>
       <p><code>Laravel</code> <code>PHP</code> <code>REST API</code> <code>MySQL</code></p>
-      <p><em>Preview dan tautan repositori tidak disediakan.</em></p>
     </td>
     <td width="50%" valign="top">
       <h4>🏭 Computerized Maintenance Management System (CMMS)</h4>
       <p>Sistem manajemen pemeliharaan mesin manufaktur untuk pemantauan <i>machine downtime</i>, penanganan kendala produksi (*andon*), stok <i>sparepart</i>, dan jadwal pemeliharaan rutin (*preventive maintenance*).</p>
       <p><code>PHP</code> <code>Laravel</code> <code>Database Architecture</code> <code>SQL Server</code></p>
-      <p><em>Preview dan tautan repositori tidak tersedia karena terikat kerahasiaan proyek.</em></p>
     </td>
   </tr>
 </table>
