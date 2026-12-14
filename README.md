@@ -1,18 +1,23 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:312e81,100:1e293b&height=190&section=header&text=0xKogami&fontSize=42&fontColor=f8fafc&animation=fadeIn&fontAlignY=36&desc=System%20Developer%20%7C%20Bot%20Developer%20%7C%20Full-Stack%20Web%20%26%20Automation&descAlignY=62&descSize=16" width="100%" />
+
+# 0xKogami a.k.a Wahdiat Resna
+**System Developer · Bot Developer · Full-Stack Web & Automation**
+
+> Membangun aplikasi web operasional, perancangan database, bot komunitas & otomasi alur kerja.
+
+<a href="https://github.com/0xKogami?tab=followers">
+  <img src="https://img.shields.io/github/followers/0xKogami?style=flat-square&color=312e81&labelColor=1e1b4b" alt="Followers" />
+</a>
+<a href="https://github.com/0xKogami?tab=repositories">
+  <img src="https://img.shields.io/badge/Focus-Web%20%26%20Bot%20Automation-4f46e5?style=flat-square" alt="Focus" />
+</a>
+<a href="mailto:wahresna@gmail.com">
+  <img src="https://img.shields.io/badge/Open%20to-Opportunities-2563eb?style=flat-square" alt="Status" />
+</a>
+
 </div>
 
-<p align="center">
-  <a href="https://github.com/0xKogami?tab=followers">
-    <img src="https://img.shields.io/github/followers/0xKogami?style=flat-square&color=312e81&labelColor=1e1b4b" alt="Followers" />
-  </a>
-  <a href="https://github.com/0xKogami?tab=repositories">
-    <img src="https://img.shields.io/badge/Focus-Web%20%26%20Bot%20Automation-4f46e5?style=flat-square" alt="Focus" />
-  </a>
-  <a href="mailto:wahresna@gmail.com">
-    <img src="https://img.shields.io/badge/Open%20to-Opportunities-2563eb?style=flat-square" alt="Status" />
-  </a>
-</p>
+---
 
 ### 👨‍💻 Tentang Saya
 
@@ -113,12 +118,15 @@ Saya adalah seorang **System Developer & Bot Creator** yang berfokus pada peranc
 
 ---
 
-### 📊 Aktivitas & Statistik GitHub
+### 📊 Ringkasan Fokus & Aktivitas
 
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=0xKogami&show_icons=true&theme=slateorange&include_all_commits=true&count_private=true&hide_border=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xKogami&layout=compact&langs_count=6&theme=slateorange&hide_border=true" />
-</div>
+| Fokus Area | Teknologi Utama | Penerapan |
+| :--- | :--- | :--- |
+| **Web & Enterprise System** | PHP, Laravel, SQL Server, MySQL | Aplikasi operasional, *RBAC*, pelaporan, & manajemen data |
+| **Bot & Automation** | Node.js (`discord.js`), Python, Telegraf | Bot komunitas, *workflow automation*, *scheduler*, & integrasi API |
+| **Frontend & UI** | HTML, CSS, Blade, Bootstrap, Tailwind | Antarmuka aplikasi web yang rapi dan nyaman digunakan |
+
+> *Grafik kontribusi harian/tahunan otomatis tampil di bagian bawah halaman profil GitHub.*
 
 ---
 
